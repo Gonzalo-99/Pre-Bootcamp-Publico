@@ -1,0 +1,67 @@
+.container {
+  width: 950px;
+  margin: 0 auto;
+  background: #eaeaea;
+  padding: 10px;
+}
+
+
+.header {
+  height: 150px;
+  background: gold;
+  margin-bottom: 10px;
+}
+
+
+.content {
+  overflow: hidden; 
+}
+
+
+.left {
+  float: left;
+  width: 700px;
+  background: deeppink;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+
+.right {
+  float: left;
+  width: 220px;
+  height: 371px;
+  background: deepskyblue;
+  margin-left: 10px;
+}
+
+
+.top-row {
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.box.blue {
+  float: left;
+  width: 210px;
+  height: 200px;
+  background: blue;
+margin: 10px;
+  
+}
+
+.box.blue:last-child {
+  margin-right: 0;
+}
+
+
+.bottom-row {
+  overflow: hidden;
+}
+
+.box.green {
+  width: 660px;
+  height: 120px;
+  background: limegreen;
+  margin: 0 auto;
+}
